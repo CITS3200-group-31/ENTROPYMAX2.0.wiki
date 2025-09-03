@@ -1,0 +1,1 @@
+Entropy Max 2.0, 2025
