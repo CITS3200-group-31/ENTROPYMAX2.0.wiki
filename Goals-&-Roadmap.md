@@ -1,6 +1,4 @@
-```
-Goals
-```
+
 ## Roadmap
 
 Project work is organised into three sprints aligned with UWA Semester 2 2025.
