@@ -66,4 +66,4 @@ python -m pip install pyinstaller
 pyinstaller --noconfirm --onedir --windowed  "frontend\main.py"
 ```
 
-After waiting for a few minutes, an output folder will appear in the directory where you started pyinstaller. Double-click the executable file inside to run it.
+After waiting for a few minutes, an output folder will appear in the directory where you started pyinstaller. Double-click the executable file inside to run it. The command `frontend\main.py` here will need to be changed to `main.py` in the main directory after all modules are integrated together in the future.
