@@ -55,3 +55,15 @@ python -m pip install -r frontend/requirements.txt  # provides GUI deps
 python -m pip install -r requirements-dev.txt       # dev/test tools (pytest, coverage, ruff, mypy)
 pytest -q tests/python
 ```
+
+### Compilation and Packaging
+
+```shell
+python3 -m venv .venv && source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python -m pip install pyinstaller
+pyinstaller --noconfirm --onedir --windowed  "frontend\main.py"
+```
+
+After waiting for a few minutes, an output folder will appear in the directory where you started pyinstaller. Double-click the executable file inside to run it.
