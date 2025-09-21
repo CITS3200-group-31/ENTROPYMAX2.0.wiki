@@ -35,7 +35,8 @@ The primary and most critical feature of the new application is allowing users t
 # Data Analysis & Graphing
 
 - **Number of Groups Selection**:
-  - [ ] Users want to be able to click on a point in the R-entropy graph (which corresponds to a specific number of groups), and the application should immediately update the map colors/group numbers and the grain size distribution graphs accordingly.
+  - [ ] Users want to be able to click on a point in the R-entropy graph (which corresponds to a specific number of groups), and the application should immediately pop up the group details.
+
 - **Grain Size Graph Interaction**:
   - [ ] Users must be able to click on any individual curve within a graph to identify which sample it corresponds to. This feature is "very, very important."
   - [ ] **Coordinate Display**: When hovering over or clicking a point on a curve, the coordinates of that point (grain size and percentage) should be displayed.
