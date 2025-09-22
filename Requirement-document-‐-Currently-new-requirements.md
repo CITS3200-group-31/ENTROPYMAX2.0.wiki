@@ -38,7 +38,7 @@ The primary and most critical feature of the new application is allowing users t
   - [ ] Users want to be able to click on a point in the R-entropy graph (which corresponds to a specific number of groups), and the application should immediately pop up the group details.
 
 - **Grain Size Graph Interaction**:
-  - [ ] Users must be able to click on any individual curve within a graph to identify which sample it corresponds to. This feature is "very, very important."
+  - [x] Users must be able to click on any individual curve within a graph to identify which sample it corresponds to. This feature is "very, very important."
   - [ ] **Coordinate Display**: When hovering over or clicking a point on a curve, the coordinates of that point (grain size and percentage) should be displayed.
 - **Graph Formatting & Appearance**:
   - [ ] **Logarithmic Axis**: The X-axis (grain size) of the grain size distribution graphs must be logarithmic by default, with an option to switch to a linear scale.
@@ -47,9 +47,9 @@ The primary and most critical feature of the new application is allowing users t
 
 ## View Linking
 
-- [ ] **Three-Way View Linking**: Seamless, multi-directional interaction must be established between the **Map View**, the **Data List View**, and the **Graph View**. An action in one view (e.g., selecting points on the map, a curve on a graph, or an item in the list) must be immediately reflected in the other two views.
+- [x] **Three-Way View Linking**: Seamless, multi-directional interaction must be established between the **Map View**, the **Data List View**, and the **Graph View**. An action in one view (e.g., selecting points on the map, a curve on a graph, or an item in the list) must be immediately reflected in the other two views.
 
-- [ ] Selecting one or more curves in a graph should highlight the corresponding points on the map.
+- [x] Selecting one or more curves in a graph should highlight the corresponding points on the map.
 
 - [x] Clicking a point on the map should highlight its corresponding entry in the data list.
 
@@ -67,8 +67,8 @@ The primary and most critical feature of the new application is allowing users t
 ## **Data Exporting**
 
 - [ ] **Map Export**: The map view must be exportable in two formats: as a static image file (e.g., PNG) and as a Google Earth file (KML), the latter being crucial for collaboration.
-- [ ] **Graph Export**: Graphs should be exportable as image files. If possible, they should also be exportable in an editable format (e.g., a CSV file containing the plot data for use in Excel).
-- [ ] **Data Export**: The final, processed data (with group assignments) should be exportable as a CSV file.
+- [x] **Graph Export**: Graphs should be exportable as image files. If possible, they should also be exportable in an editable format (e.g., a CSV file containing the plot data for use in Excel).
+- [x] **Data Export**: The final, processed data (with group assignments) should be exportable as a CSV file.
 
 ## **Non-Functional & Project Management Requirements**
 
