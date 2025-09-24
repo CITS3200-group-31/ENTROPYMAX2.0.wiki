@@ -1,5 +1,3 @@
-# ENTROPYMAX 2.0 - CLI Architecture Assessment & Integration Plan
-
 ## Current State Analysis
 
 ### Frontend Parameters Available
