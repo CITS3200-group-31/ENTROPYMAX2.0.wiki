@@ -100,7 +100,7 @@ graph TD
 3. [x] Add data validation for CSV format requirements - Already done in front end
 4. [ ] Ensure proper parquet I/O handling
 
-- Frontend Integration - Ask Dongkai
+- Frontend Integration - Final Step, Remind Dongkai
 1. [ ] Implement frontend CLI command generation
 2. [ ] Implement error handling in frontend
 
