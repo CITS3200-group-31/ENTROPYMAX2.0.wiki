@@ -14,8 +14,8 @@ Based on geological analysis requirements:
 ```bash
 --raw-csv PATH          # Path to grain size distribution CSV file
 --gps-csv PATH          # Path to GPS coordinates CSV file  
---min-groups N          # Minimum k for clustering (default: 2, range: 2-84)
---max-groups N          # Maximum k for clustering (default: 20, range: 2-84)
+--min-groups N          # Minimum k for clustering (default: 2, range: 2-20)
+--max-groups N          # Maximum k for clustering (default: 20, range: 2-20)
 --permutations False    # Enable CH permutation testing (default: false), default - count 100
 --row-proportions True  # Enable row proportion normalization (default: true)
 ```
