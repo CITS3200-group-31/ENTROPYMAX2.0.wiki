@@ -35,7 +35,7 @@ The primary and most critical feature of the new application is allowing users t
 # Data Analysis & Graphing
 
 - **Number of Groups Selection**:
-  - [ ] Users want to be able to click on a point in the R-entropy graph (which corresponds to a specific number of groups), and the application should immediately pop up the group details.
+  - [x] Users want to be able to click on a point in the R-entropy graph (which corresponds to a specific number of groups), and the application should immediately pop up the group details.
 
 - **Grain Size Graph Interaction**:
   - [x] Users must be able to click on any individual curve within a graph to identify which sample it corresponds to. This feature is "very, very important."
@@ -43,7 +43,7 @@ The primary and most critical feature of the new application is allowing users t
 - **Graph Formatting & Appearance**:
   - [x] **Logarithmic Axis**: The X-axis (grain size) of the grain size distribution graphs must be logarithmic by default, with an option to switch to a linear scale.
   - [x] **Uniform Axes**: When multiple group graphs are displayed simultaneously, they must all share the same X/Y axis limits, dimensions, and scale for easy comparison in publications. A "reset" or "synchronize axes" button would be useful.
-  - [ ] **Font and Line Weight**: To meet publication standards, the font size of labels and the thickness of the curves must be adjustable.
+  - [x] **Font and Line Weight**: To meet publication standards, the font size of labels and the thickness of the curves must be adjustable.
 
 ## View Linking
 
@@ -61,12 +61,12 @@ The primary and most critical feature of the new application is allowing users t
 
 - [ ] A search bar should be added to the data list to allow users to quickly find specific samples.
 
-- [ ] A filter option to "show only selected points" should be provided.
+- [x] A filter option to "show only selected points" should be provided.
 - [x] **Full-Screen Option**: All independent windows (like graphs and the map) should have a full-screen option.
 
 ## **Data Exporting**
 
-- [ ] **Map Export**: The map view must be exportable in two formats: as a static image file (e.g., PNG) and as a Google Earth file (KML), the latter being crucial for collaboration.
+- [x] **Map Export**: The map view must be exportable in two formats: as a static image file (e.g., PNG) and as a Google Earth file (KML), the latter being crucial for collaboration.
 - [x] **Graph Export**: Graphs should be exportable as image files. If possible, they should also be exportable in an editable format (e.g., a CSV file containing the plot data for use in Excel).
 - [x] **Data Export**: The final, processed data (with group assignments) should be exportable as a CSV file.
 
