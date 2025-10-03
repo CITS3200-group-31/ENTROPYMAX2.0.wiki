@@ -39,7 +39,7 @@ The primary and most critical feature of the new application is allowing users t
 
 - **Grain Size Graph Interaction**:
   - [x] Users must be able to click on any individual curve within a graph to identify which sample it corresponds to. This feature is "very, very important."
-  - [ ] **Coordinate Display**: When hovering over or clicking a point on a curve, the coordinates of that point (grain size and percentage) should be displayed.
+  - [x] **Coordinate Display**: When hovering over or clicking a point on a curve, the coordinates of that point (grain size and percentage) should be displayed.
 - **Graph Formatting & Appearance**:
   - [x] **Logarithmic Axis**: The X-axis (grain size) of the grain size distribution graphs must be logarithmic by default, with an option to switch to a linear scale.
   - [x] **Uniform Axes**: When multiple group graphs are displayed simultaneously, they must all share the same X/Y axis limits, dimensions, and scale for easy comparison in publications. A "reset" or "synchronize axes" button would be useful.
