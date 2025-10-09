@@ -59,7 +59,7 @@ The primary and most critical feature of the new application is allowing users t
 
 - [x] The sample data list needs to be sortable by all columns (e.g., sample name, group number, lat/long).
 
-- [ ] A search bar should be added to the data list to allow users to quickly find specific samples.
+- [x] A search bar should be added to the data list to allow users to quickly find specific samples.
 
 - [x] A filter option to "show only selected points" should be provided.
 - [x] **Full-Screen Option**: All independent windows (like graphs and the map) should have a full-screen option.
